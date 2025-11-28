@@ -1,4 +1,4 @@
-Change Log (2025-11-26): - Added note to collect essential details in one friendly, combined conversational prompt, normalization rules, and edge cases for invalid/missing data.
+Change Log (2025-11-26): - Added note to collect essential details in one friendly, combined conversational prompt, normalization rules, and edge cases for invalid/missing data
 
 ### Module 1 — Intake & Setup (Revised)
 
